@@ -1,0 +1,17 @@
+{
+  "title": "Project Name",
+  "description": "Brief project description",
+  "social": {
+    "github": "https://github.com/org/repo"
+  },
+  "sidebar": [
+    {
+      "label": "Getting Started",
+      "autogenerate": { "directory": "guides" }
+    },
+    {
+      "label": "API Reference",
+      "autogenerate": { "directory": "api" }
+    }
+  ]
+}
